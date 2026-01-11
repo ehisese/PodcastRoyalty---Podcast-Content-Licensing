@@ -100,7 +100,6 @@
     auto-renew: bool
   }
 )
-
 ;; Stream Analytics
 (define-map episode-streams
   { episode-id: uint, listener: principal }
