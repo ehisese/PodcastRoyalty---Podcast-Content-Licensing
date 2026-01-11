@@ -126,7 +126,6 @@
     total-streams: uint
   }
 )
-
 ;; Sponsorship Deals
 (define-map episode-sponsorships
   { episode-id: uint, sponsor: principal }
