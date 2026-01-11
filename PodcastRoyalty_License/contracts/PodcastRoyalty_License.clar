@@ -429,7 +429,6 @@
     (ok license-id)
   )
 )
-
 (define-private (distribute-episode-royalties (episode-id uint) (podcast-id uint) (amount uint))
   (let
     (
