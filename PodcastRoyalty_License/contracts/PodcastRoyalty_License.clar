@@ -570,7 +570,6 @@
         is-active: true
       }
     )
-    
     ;; Update episode revenue
     (map-set episodes
       { episode-id: episode-id }
