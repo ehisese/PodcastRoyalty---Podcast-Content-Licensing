@@ -380,7 +380,6 @@
         (asserts! (< (get expires-at existing-access) current-time) err-already-licensed)
       true
     )
-    
     ;; Transfer payment (handled by distribute-royalties)
     (try! (distribute-episode-royalties episode-id episode-podcast-id net-revenue))
     
