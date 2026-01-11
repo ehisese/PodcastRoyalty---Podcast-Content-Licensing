@@ -494,7 +494,6 @@
       { episode-id: episode-id }
       (merge episode { total-streams: (+ (get total-streams episode) u1) })
     )
-    
     ;; Update creator stats
     (let
       (
