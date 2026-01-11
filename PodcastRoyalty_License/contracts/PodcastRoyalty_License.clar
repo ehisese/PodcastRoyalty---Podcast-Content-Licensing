@@ -70,7 +70,6 @@
     license-tier: (string-ascii 32)
   }
 )
-
 ;; User Episode Access
 (define-map user-episode-access
   { user: principal, episode-id: uint }
